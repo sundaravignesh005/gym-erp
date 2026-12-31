@@ -1,0 +1,2 @@
+export const school = { name: "St Micheal Schools", email: "", phone: "040-44600600 / 69106666 Ext. 401/402" };
+export const nav = [["/", "Home"], ["/about", "Who We Are"], ["/academics", "Academics"], ["/pre-primary", "Pre-primary"], ["/primary", "Primary"], ["/high-school", "High School"], ["/student-life", "Student Life"], ["/facilities", "Facilities"], ["/achievements", "Achievements"], ["/gallery", "Gallery"], ["/news", "News"], ["/admissions", "Admissions"], ["/careers", "Careers"], ["/contact", "Contact"]] as const;
