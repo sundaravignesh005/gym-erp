@@ -565,6 +565,10 @@ h1,h2,h3 { @apply font-bold text-balance; color:#171d36; }
 .placement-card h3 { margin:0 0 8px; font-size:clamp(32px,4vw,42px); font-weight:900; color:#c9202b; letter-spacing:-1px; }
 .placement-card h4 { margin:0 0 10px; font-size:17px; color:#17213c; font-weight:800; }
 .placement-card p { margin:0; font-size:13px; color:#6c707b; line-height:1.6; }
+.placement-excellence .placement-card { min-height:220px; text-align:left; }
+.placement-excellence .placement-card-label { display:block; margin-bottom:18px; color:#c9202b; font-size:10px; font-weight:800; letter-spacing:1.1px; }
+.placement-excellence .placement-card h3 { margin:0 0 9px; color:#17213c; font-size:19px; font-weight:800; letter-spacing:0; }
+.placement-excellence .placement-card p { font-size:14px; line-height:1.7; }
 
 /* Recruiters Showcase with Logos */
 .recruiters-showcase { padding:85px 0; background:#fff; }

@@ -34,40 +34,34 @@ const rankings = [
 
 const placementHighlights = [
   {
-    icon: "🎯",
-    number: "95%",
-    title: "Overall Placement",
-    description: "Consistent placement record year after year"
+    label: "PLACEMENT CELL",
+    title: "Placement Guidance",
+    description: "The placement office shares recruitment notices and helps eligible students understand each application process."
   },
   {
-    icon: "💰",
-    number: "₹45 LPA",
-    title: "Highest Package",
-    description: "Top package offered by leading tech companies"
+    label: "PREPARATION",
+    title: "Interview Preparation",
+    description: "Students can build confidence through practice interviews, aptitude preparation and resume feedback."
   },
   {
-    icon: "📊",
-    number: "₹8.5 LPA",
-    title: "Average Package",
-    description: "Industry-competitive average salary"
+    label: "CAREER ADVICE",
+    title: "Career Guidance",
+    description: "Faculty and placement staff help students consider roles that fit their strengths and interests."
   },
   {
-    icon: "🏢",
-    number: "250+",
-    title: "Companies",
-    description: "Top recruiters visiting campus annually"
+    label: "EMPLOYER ENGAGEMENT",
+    title: "Recruitment Visits",
+    description: "The college coordinates with employers to arrange recruitment activities and information sessions."
   },
   {
-    icon: "🎓",
-    number: "60%",
-    title: "Multiple Offers",
-    description: "Students receiving 2+ job offers"
+    label: "WORK EXPERIENCE",
+    title: "Internship Support",
+    description: "Students receive guidance on finding internships and preparing for workplace experience."
   },
   {
-    icon: "🌟",
-    number: "100%",
-    title: "CSE Placement",
-    description: "Complete placement in flagship programs"
+    label: "SKILL DEVELOPMENT",
+    title: "Workshops and Projects",
+    description: "Practical projects and focused workshops help students strengthen job-related skills."
   }
 ];
 
@@ -335,16 +329,15 @@ export default function Home() {
     <section className="placement-excellence">
       <div className="wrap">
         <div className="section-heading center">
-          <span className="eyebrow">Career Success</span>
-          <h2>Outstanding Placement Records</h2>
-          <p>Our dedicated Training & Placement Cell ensures every student gets the best career opportunities</p>
+          <span className="eyebrow">Training &amp; Placement</span>
+          <h2>Career Preparation and Placement Support</h2>
+          <p>The Training and Placement Cell works with students as they prepare for recruitment, internships and their first steps after college.</p>
         </div>
         <div className="placement-grid">
           {placementHighlights.map((item, idx) => (
             <div key={idx} className="placement-card">
-              <div className="placement-icon">{item.icon}</div>
-              <h3>{item.number}</h3>
-              <h4>{item.title}</h4>
+              <span className="placement-card-label">{item.label}</span>
+              <h3>{item.title}</h3>
               <p>{item.description}</p>
             </div>
           ))}
